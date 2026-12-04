@@ -315,6 +315,7 @@
         "dialog",
         "sheet",
         "skeleton",
+        "tooltip",
         "florinp/tungsten-registry/lib#v0.2.2",
         "florinp/tungsten-registry/form#v0.2.2"
       ],
