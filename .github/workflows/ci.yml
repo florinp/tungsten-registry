@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    name: Check and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      # Every file exists and every dependency between items is on this
+      # version's tag.
+      - run: node scripts/check.mjs
+      # shadcn build validates every item against the registry schema.
+      - run: node scripts/build-local.mjs

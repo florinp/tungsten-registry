@@ -1,0 +1,13 @@
+{
+  "name": "tungsten-registry",
+  "private": true,
+  "version": "1.0.0-rc.1",
+  "description": "The @tungsten shadcn registry: the React components of Tungsten admin panels, installed from GitHub.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build:local": "node scripts/build-local.mjs",
+    "version": "node scripts/set-version.mjs && git add registry.json"
+  }
+}
