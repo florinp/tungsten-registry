@@ -7,7 +7,7 @@ You don't normally install from it by hand. `laravel tungsten:install` and `lara
 To install an item yourself:
 
 ```sh
-npx shadcn@4.24.0 add florinp/tungsten-registry/panel#v0.2.1
+npx shadcn@4.24.0 add florinp/tungsten-registry/panel#v0.2.2
 ```
 
 ## Layout
@@ -39,7 +39,7 @@ node scripts/build-local.mjs            # writes dist/<item>.json
 `dist/` holds every item as JSON, with the dependencies between items rewritten to absolute paths in `dist/`. Pass the directory to the installer, and the shadcn CLI installs from it without GitHub:
 
 ```sh
-laravel tungsten:install --registry /path/to/tungsten-registry/dist --core /path/to/tungsten-admin-core-0.2.1.tgz
+laravel tungsten:install --registry /path/to/tungsten-registry/dist --core /path/to/tungsten-admin-core-0.2.2.tgz
 ```
 
 The Tungsten repository's upgrade test and its CI fixture use the same build.
