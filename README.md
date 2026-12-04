@@ -43,3 +43,7 @@ laravel tungsten:install --registry /path/to/tungsten-registry/dist --core /path
 ```
 
 The Tungsten repository's upgrade test and its CI fixture use the same build.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
