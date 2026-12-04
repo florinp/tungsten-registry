@@ -294,6 +294,7 @@
         "button",
         "alert",
         "alert-dialog",
+        "sonner",
         "florinp/tungsten-registry/lib#v0.2.2"
       ],
       "files": [
