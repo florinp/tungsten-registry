@@ -1,7 +1,7 @@
 {
   "name": "tungsten-registry",
   "private": true,
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "The @tungsten shadcn registry: the React components of Tungsten admin panels, installed from GitHub.",
   "license": "MIT",
   "type": "module",

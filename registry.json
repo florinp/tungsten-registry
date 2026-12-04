@@ -53,7 +53,7 @@
         "button",
         "calendar",
         "popover",
-        "florinp/tungsten-registry/theme#v0.2.2"
+        "florinp/tungsten-registry/theme#v0.2.3"
       ]
     },
     {
@@ -135,7 +135,7 @@
         "badge",
         "button",
         "collapsible",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -234,7 +234,7 @@
       ],
       "registryDependencies": [
         "button",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -255,8 +255,8 @@
         "collapsible",
         "tabs",
         "field",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/form#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/form#v0.2.3"
       ],
       "files": [
         {
@@ -303,7 +303,7 @@
         "alert",
         "alert-dialog",
         "sonner",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -325,8 +325,8 @@
         "sheet",
         "skeleton",
         "tooltip",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/form#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/form#v0.2.3"
       ],
       "files": [
         {
@@ -365,8 +365,8 @@
         "popover",
         "tabs",
         "tooltip",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/actions#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/actions#v0.2.3"
       ],
       "files": [
         {
@@ -405,7 +405,7 @@
         "card",
         "table",
         "tooltip",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -426,8 +426,8 @@
         "chart",
         "select",
         "skeleton",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/table#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/table#v0.2.3"
       ],
       "files": [
         {
@@ -463,8 +463,8 @@
         "empty",
         "sheet",
         "skeleton",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/theme#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/theme#v0.2.3"
       ]
     },
     {
@@ -490,7 +490,7 @@
         "popover",
         "separator",
         "sidebar",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ]
     },
     {
@@ -513,10 +513,10 @@
         "badge",
         "button",
         "card",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/theme#v0.2.2",
-        "florinp/tungsten-registry/notifications#v0.2.2",
-        "florinp/tungsten-registry/tenant-switcher#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/theme#v0.2.3",
+        "florinp/tungsten-registry/notifications#v0.2.3",
+        "florinp/tungsten-registry/tenant-switcher#v0.2.3"
       ],
       "files": [
         {
@@ -550,7 +550,7 @@
         "popover",
         "separator",
         "toggle",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -573,8 +573,8 @@
       ],
       "registryDependencies": [
         "skeleton",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/editor-toolbar#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/editor-toolbar#v0.2.3"
       ],
       "files": [
         {
@@ -607,8 +607,8 @@
         "skeleton",
         "tabs",
         "textarea",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/editor-toolbar#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/editor-toolbar#v0.2.3"
       ],
       "files": [
         {
@@ -653,7 +653,7 @@
       ],
       "registryDependencies": [
         "skeleton",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -686,7 +686,7 @@
         "collapsible",
         "dropdown-menu",
         "field",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -716,8 +716,8 @@
         "input",
         "select",
         "switch",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/table#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/table#v0.2.3"
       ],
       "files": [
         {
@@ -745,8 +745,8 @@
         "button",
         "select",
         "table",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/table#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/table#v0.2.3"
       ],
       "files": [
         {
@@ -768,7 +768,7 @@
       "description": "Opt-in: Column.Summarize, sums, averages, counts and ranges under the table, for the page and for every matching record, computed in SQL.",
       "registryDependencies": [
         "table",
-        "florinp/tungsten-registry/table#v0.2.2"
+        "florinp/tungsten-registry/table#v0.2.3"
       ],
       "files": [
         {
@@ -799,7 +799,7 @@
         "button",
         "skeleton",
         "table",
-        "florinp/tungsten-registry/table#v0.2.2"
+        "florinp/tungsten-registry/table#v0.2.3"
       ],
       "files": [
         {
@@ -832,7 +832,7 @@
         "button",
         "command",
         "dialog",
-        "florinp/tungsten-registry/lib#v0.2.2"
+        "florinp/tungsten-registry/lib#v0.2.3"
       ],
       "files": [
         {
@@ -862,17 +862,17 @@
         "card",
         "skeleton",
         "tabs",
-        "florinp/tungsten-registry/shell#v0.2.2",
-        "florinp/tungsten-registry/form#v0.2.2",
-        "florinp/tungsten-registry/table#v0.2.2",
-        "florinp/tungsten-registry/fields#v0.2.2",
-        "florinp/tungsten-registry/file-upload#v0.2.2",
-        "florinp/tungsten-registry/layouts#v0.2.2",
-        "florinp/tungsten-registry/entries#v0.2.2",
-        "florinp/tungsten-registry/widgets#v0.2.2",
-        "florinp/tungsten-registry/lib#v0.2.2",
-        "florinp/tungsten-registry/actions#v0.2.2",
-        "florinp/tungsten-registry/theme#v0.2.2"
+        "florinp/tungsten-registry/shell#v0.2.3",
+        "florinp/tungsten-registry/form#v0.2.3",
+        "florinp/tungsten-registry/table#v0.2.3",
+        "florinp/tungsten-registry/fields#v0.2.3",
+        "florinp/tungsten-registry/file-upload#v0.2.3",
+        "florinp/tungsten-registry/layouts#v0.2.3",
+        "florinp/tungsten-registry/entries#v0.2.3",
+        "florinp/tungsten-registry/widgets#v0.2.3",
+        "florinp/tungsten-registry/lib#v0.2.3",
+        "florinp/tungsten-registry/actions#v0.2.3",
+        "florinp/tungsten-registry/theme#v0.2.3"
       ],
       "files": [
         {
@@ -918,8 +918,8 @@
       "type": "registry:file",
       "title": "Tungsten Inertia page",
       "registryDependencies": [
-        "florinp/tungsten-registry/admin#v0.2.2",
-        "florinp/tungsten-registry/config#v0.2.2"
+        "florinp/tungsten-registry/admin#v0.2.3",
+        "florinp/tungsten-registry/config#v0.2.3"
       ],
       "files": [
         {
@@ -935,7 +935,7 @@
       "title": "Tungsten panel",
       "description": "Everything a panel needs: the page, the shell and every built-in renderer.",
       "registryDependencies": [
-        "florinp/tungsten-registry/page#v0.2.2"
+        "florinp/tungsten-registry/page#v0.2.3"
       ],
       "files": []
     }
